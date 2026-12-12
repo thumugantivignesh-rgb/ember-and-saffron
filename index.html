@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#201e1b">
+<title>Ember &amp; Saffron · Modern Indian Kitchen</title>
+<meta name="description" content="Explore Ember & Saffron, a fictional modern Indian kitchen. Browse the menu, signature dishes, gallery and sample opening hours.">
+<link rel="icon" href="assets/flame.svg"><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body>
+<a class="skip" href="#menu">Skip to menu</a>
+<header class="frame"><a class="brand" href="#home"><img src="assets/flame.svg" alt="">Ember &amp; Saffron</a><nav aria-label="Main navigation"><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></nav><a class="demo" href="#footer">Demo site</a></header>
+<main id="home">
+<section class="hero frame" aria-labelledby="headline">
+<div class="hero-copy"><div class="eyebrow"><i></i> Modern Indian kitchen</div>
+<h1 id="headline">INDIAN<br><span>BY FIRE.</span></h1>
+<p>Bold spices, slow embers, and a modern take on the Indian table.</p>
+<div class="actions"><a class="btn solid" href="#menu">View Menu <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 3 13 13M6 16h10V6"/></svg></a><span id="hero-directions"></span></div></div>
+<div class="feature"><div class="photo"><img id="feature-img" src="assets/curry.jpg" alt="Butter chicken finished with a swirl of cream"><span class="photo-tag"><span aria-hidden="true">✷</span> House signature</span></div>
+<div class="feature-caption"><span id="feature-count">01 / 03</span><strong id="feature-name" aria-live="polite">Ember Butter Chicken</strong><button id="prev" aria-label="Previous signature dish">←</button><button id="next" aria-label="Next signature dish">→</button></div></div>
+</section>
+<div class="status-strip"><div class="frame"><a href="#visit"><span class="dot"></span><span id="live-status">Sample hours</span> <span aria-hidden="true">↗</span></a><span class="strip-note">Sample hours · India Standard Time</span></div></div>
+<section id="menu" class="frame section"><div class="section-head"><div><div class="eyebrow"><i></i> From the kitchen</div><h2>THE MENU<span>.</span></h2></div><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input id="search" type="search" aria-label="Search menu by dish or ingredient" placeholder="Search dishes or ingredients"></label></div>
+<div id="filters" role="group" aria-label="Menu categories"></div><div id="results" class="sr" role="status"></div><div id="dishes"></div></section>
+<section id="gallery" class="frame section"><div class="eyebrow"><i></i> At our table</div><h2>GALLERY<span>.</span></h2><div class="gallery"><figure><img loading="lazy" src="assets/dining.jpg" alt="Sunlight falling across wooden tables in a dark dining room"><figcaption>The dining room</figcaption></figure><figure><img loading="lazy" src="assets/tikka.jpg" alt="Spiced chicken cooking over hot coals on skewers"><figcaption>Over the embers</figcaption></figure></div></section>
+<section id="visit" class="frame section"><div class="eyebrow"><i></i> Plan your visit</div><h2>VISIT US<span>.</span></h2><div class="visit-grid"><div><h3>Sample hours</h3><p class="small">India Standard Time · Asia/Kolkata</p><dl id="hours"></dl></div><div><div id="map"><span aria-hidden="true">⌖</span>Restaurant location will appear here.</div><p id="address"></p><p id="booking"></p><div id="contacts" class="actions"></div></div></div></section>
+</main><footer id="footer"><div class="frame"><div><a class="brand" href="#home"><img src="assets/flame.svg" alt="">Ember &amp; Saffron</a><p id="about"></p></div><div><span class="demo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/pixel-ember.png"><img src="assets/pixel-ember.gif" width="54" height="60" alt=""></picture>Fictional restaurant · Demo website</span><div id="social"></div></div></div></footer>
+<nav id="bottom" aria-label="Mobile shortcuts"><a href="#menu">Menu ↘</a></nav>
+</body></html>
